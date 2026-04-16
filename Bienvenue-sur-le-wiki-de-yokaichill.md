@@ -1,90 +1,64 @@
-# Bienvenue sur le wiki de yokaichill
+# Bienvenue sur le wiki de Yokaichill
 
-A travers ce guide vous trouverez une importante source de réponse, une documentation claire encadrant le projet
+Ce wiki regroupe l’ensemble de la documentation du projet **Yokaichill**.
 
-## Fonctionnalités
-
-###  Radar
-
-* 👉 [Guide des lieux](Guide-des-lieux)
-
-###  Voyage
-
-* 👉 [Guide des lieux](Guide-des-lieux)
-
-### Yo-kai
-
-* 👉 [Guide des Yo-kai](Guide-Yokai)
-
-###  Médailles
-
-* 👉 [Guide des lieux](Guide-des-lieux)
-
-###  Medallium
-
-* 👉 [Guide des lieux](Guide-des-lieux)
-
-### 🎒 Inventaire
-
-* 👉 [Guide des objets](Guide-Objets)
-
-### 🎒 Objets
-
-* 👉 [Guide des objets](Guide-Objets)
-
-### 🎒 Progression
-
-* 👉 [Guide des objets](Guide-Objets)
-
-### 🎒 Quêtes
-
-* 👉 [Guide des objets](Guide-Objets)
-
-
-### 🎒 Fusion
-
-* 👉 [Guide des objets](Guide-Objets)
-
-
-### 🎒 Bingo-Kai
-
-* 👉 [Guide des objets](Guide-Objets)
-
-### 🎒 Yo-Criminels
-
-* 👉 [Guide des objets](Guide-Objets)
-
-### 🎒 Bureau de poste (mot de passe)
-
-* 👉 [Guide des objets](Guide-Objets)
-
-### 🎒 Yokaipad
-
-* 👉 [Guide des objets](Guide-Objets)
-
-### 🎒 Terr'heure
-
-* 👉 [Guide des objets](Guide-Objets)
-
-
-###  Paramètres
-
-* 👉 [Guide des lieux](Guide-des-lieux)
-
-
-
-
+Il a pour objectif de fournir une vue claire et structurée des différentes fonctionnalités et systèmes du jeu.
 
 ---
 
-## 🚀 Commencer
+## Présentation
 
-* 👉 [Introduction](Introduction)
+Yokaichill est une application web développée en JavaScript, reposant sur une interface en HTML et CSS.
+
+Le projet s’articule autour de plusieurs mécaniques :
+
+* exploration
+* collection
+* progression
+* gestion d’objets
+
+Chaque élément du jeu dispose de son propre guide détaillé.
 
 ---
 
-## 💡 Astuce
+## Navigation
 
-Utilise le menu à gauche pour naviguer facilement entre les catégories !
+### Fonctionnalités principales
 
+* 👉 [[Radar]]
+* 👉 [[Voyage]]
+* 👉 [[Yo-kai]]
+* 👉 [[Médailles]]
+* 👉 [[Medallium]]
 
+---
+
+### Systèmes de jeu
+
+* 👉 [[Inventaire]]
+* 👉 [[Objets]]
+* 👉 [[Progression]]
+* 👉 [[Quêtes]]
+* 👉 [[Fusion]]
+* 👉 [[Bingo-Kai]]
+* 👉 [[Yo-criminels]]
+* 👉 [[Bureau-de-poste]]
+* 👉 [[Yokaipad]]
+* 👉 [[Terrheure]]
+
+---
+
+### Configuration
+
+* 👉 [[Paramètres]]
+
+---
+
+## Organisation du wiki
+
+Chaque page contient :
+
+* une description claire
+* le fonctionnement du système
+* les interactions avec les autres éléments
+* des exemples si nécessaire
