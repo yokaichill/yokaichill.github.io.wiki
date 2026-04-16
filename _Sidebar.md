@@ -1,20 +1,30 @@
-# 📚 Menu
+# Navigation
 
-## 🏠 Général
+## Fonctionnalités
 
-* [Accueil](Home)
-* [Introduction](Introduction)
+* [[Radar]]
+* [[Voyage]]
+* [[Yo-kai]]
+* [[Médailles]]
+* [[Medallium]]
 
-## 👻 Yo-kai
+---
 
-* [Guide des Yo-kai](Guide-Yokai)
+## Systèmes
 
-  * [Feu](Yokai-Feu)
-  * [Eau](Yokai-Eau)
+* [[Inventaire]]
+* [[Objets]]
+* [[Progression]]
+* [[Quêtes]]
+* [[Fusion]]
+* [[Bingo-Kai]]
+* [[Yo-criminels]]
+* [[Bureau-de-poste]]
+* [[Yokaipad]]
+* [[Terrheure]]
 
-## 🎒 Objets
+---
 
-* [Guide des objets](Guide-Objets)
+## Configuration
 
-  * [Soin](Objets-Soin)
-  * [Combat](Objets-Combat)
+* [[Paramètres]]
